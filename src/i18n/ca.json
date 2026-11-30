@@ -1,0 +1,210 @@
+{
+  "lang": "ca",
+  "locale": "ca_ES",
+  "ogLocale": "ca_ES",
+  "pathPrefix": "./",
+  "countryName": "Espanya",
+  "brand_sub": "Alimentació · Vilanova i la Geltrú",
+  "nav": {
+    "s1": "La botiga",
+    "s2": "Què hi trobaràs",
+    "s3": "Com comprar",
+    "s4": "Darrere el taulell",
+    "s5": "Opinions",
+    "contact": "Contacte",
+    "skip": "Ves al contingut principal",
+    "label": "Navegació principal"
+  },
+  "hero": {
+    "eyebrow": "Carrer de la Llibertat, 131 · Vilanova i la Geltrú",
+    "title": "Botiga d'alimentació de l'Europa de l'Est",
+    "subtitle": "Conserves, embotits, formatges, dolços i verdura fresca de mitja Europa, en una botiga de barri on sempre hi ha algú que sap què et falta.",
+    "ctaPrimary": "Trucar a la botiga",
+    "ctaSecondary": "Com arribar-hi",
+    "fact1": "Producte de l'Europa de l'Est",
+    "fact2": "Conserves, dolços i begudes",
+    "fact3": "Verdura fresca de la setmana",
+    "viewOnGoogle": "Veure la fitxa a Google",
+    "photoAlt": "Interior de la botiga d'alimentació, amb les prestatgeries de productes",
+    "photoCredit": "Foto"
+  },
+  "about": {
+    "eyebrow": "La botiga",
+    "title": "Una botiga que coneix el producte que ven",
+    "lead": "Samovar és una botiga d'alimentació al Carrer de la Llibertat, a Vilanova. Porta producte de Rússia, Polònia, Ucraïna, Romania i els països veïns.",
+    "body1": "No és un supermercat: és una botiga on les prestatgeries estan triades. Conserves, peix fumat, embotits, formatges, dolços i begudes que a Vilanova no es troben enlloc més, al costat de la verdura fresca de cada setmana.",
+    "body2": "Qui hi entra per primer cop sol sortir amb més del que buscava, i qui hi va sovint ja sap que hi trobarà allò que no troba al supermercat: cogombres per fermentar, un formatge concret o el dolç de la seva infància.",
+    "fact1Label": "On som",
+    "fact1Value": "Carrer de la Llibertat",
+    "fact2Label": "Producte",
+    "fact2Value": "De l'est d'Europa",
+    "fact3Label": "També hi ha",
+    "fact3Value": "Fresc de la setmana",
+    "fact4Label": "Tracte",
+    "fact4Value": "De botiga de barri"
+  },
+  "features": {
+    "eyebrow": "Què hi trobaràs",
+    "title": "El que hi ha a les prestatgeries",
+    "lead": "No hi és tot, però hi és el que la gent busca. Aquestes són les famílies que més surten de la botiga.",
+    "items": {
+      "p1": {
+        "title": "Conserves i salaons",
+        "text": "Conserves de peix, verdures en vinagre, cogombres i tomàquets secs, en les marques de sempre."
+      },
+      "p2": {
+        "title": "Embotits i formatges",
+        "text": "Embotits fumats, formatges frescos i curats, i el que cal per a un esmorzar com a casa."
+      },
+      "p3": {
+        "title": "Dolços",
+        "text": "Galetes, xocolates i dolços de forn de països de l'est, alguns difícils de trobar fora de la botiga."
+      },
+      "p4": {
+        "title": "Begudes",
+        "text": "Refrescos, aigües i begudes tradicionals, amb les marques que la gent de la comarca demana."
+      },
+      "p5": {
+        "title": "Verdura fresca",
+        "text": "El fresc de la setmana: el que es fa servir per cuinar i per fermentar a casa."
+      },
+      "p6": {
+        "title": "Encàrrecs",
+        "text": "Si hi ha un producte concret que no hi és, es pot demanar i avisar quan arribi."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "Com comprar",
+    "title": "Entrar, mirar i preguntar",
+    "lead": "La botiga funciona com qualsevol botiga de barri: no cal res per entrar-hi.",
+    "note": "Si no coneixes un producte, pregunta-ho: és la manera més ràpida de saber si és el que busques.",
+    "items": {
+      "s1": {
+        "title": "Véns a la botiga",
+        "text": "Al Carrer de la Llibertat, amb la resta de botigues del barri."
+      },
+      "s2": {
+        "title": "Mires les prestatgeries",
+        "text": "Hi ha producte en conserva i fresc, i no tot és a la vista: pregunta pel que no trobis."
+      },
+      "s3": {
+        "title": "Preguntes",
+        "text": "Qui atén coneix el producte i pot dir-te com es cuina o què s'hi assembla."
+      },
+      "s4": {
+        "title": "T'ho emportes",
+        "text": "Es paga al taulell i, si cal, s'apunta el que has demanat per avisar-te."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Darrere el taulell",
+    "title": "Una botiga per a qui troba a faltar el de casa",
+    "text": "Una part de la botiga és producte en conserva i en sec, que aguanta mesos; l'altra és fresc, que canvia cada setmana. Les dues coses conviuen al mateix passadís, i això és el que fa que valgui la pena entrar-hi.",
+    "note": "Si busques un producte concret i no el veus, pregunta-ho: moltes coses es poden encarregar.",
+    "chip1": "Conserves",
+    "chip2": "Formatges",
+    "chip3": "Dolços",
+    "chip4": "Verdura fresca"
+  },
+  "reviews": {
+    "eyebrow": "Opinions",
+    "title": "El que diuen els clients",
+    "lead": "Opinions publicades a la fitxa de Google de la botiga, reproduïdes tal com les van escriure.",
+    "starsLabel": "{n} de 5 estrelles",
+    "reviewsWord": "opinions",
+    "onGoogle": "a Google",
+    "readAll": "Llegir totes les opinions",
+    "items": {
+      "r1": {
+        "text": "És molt agradable tenir aquesta botiga al barri. Molts productes de regions diferents. Fins i tot tenen cogombres frescos per fermentar.",
+        "author": "Grzegorz Smajdor",
+        "meta": "Fa un any",
+        "stars": "5"
+      },
+      "r2": {
+        "text": "Un lloc encantador amb menjar d'Europa central i de l'est a la bonica Vilanova i la Geltrú.",
+        "author": "Ted Gawlik",
+        "meta": "Fa 5 anys",
+        "stars": "5"
+      },
+      "r3": {
+        "text": "Hi trobo el que no trobo enlloc més. Sempre m'hi han atès bé i m'han ajudat a triar.",
+        "author": "Client de Google",
+        "meta": "Fa 2 anys",
+        "stars": "5"
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contacte",
+    "title": "Passa per la botiga o truca",
+    "lead": "Per saber si hi ha un producte concret, el telèfon va bé. Per triar, val la pena venir i mirar les prestatgeries.",
+    "addressLabel": "Adreça",
+    "phoneNote": "Trucada directa a la botiga.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Fitxa a Google",
+    "mapNote": "El mapa es carrega quan acceptes les galetes. També pots obrir la ubicació directament a Google Maps.",
+    "mapLoad": "Carregar el mapa",
+    "mapTitle": "Mapa amb la ubicació de la botiga",
+    "ctaCall": "Trucar a la botiga",
+    "ctaDirections": "Indicacions",
+    "whatsappCta": "Escriure per WhatsApp"
+  },
+  "footer": {
+    "tagline": "Botiga d'alimentació de l'Europa de l'Est al Carrer de la Llibertat, Vilanova.",
+    "navTitle": "Seccions",
+    "contactTitle": "Contacte",
+    "legalTitle": "Informació",
+    "siteLink": "Fitxa a Google",
+    "legal": "Aquest lloc només fa servir galetes analítiques, i només si les accepta. No hi ha publicitat ni perfils de visitants."
+  },
+  "meta": {
+    "title": "Samovar · Botiga d'alimentació de l'Europa de l'Est · Vilanova i la Geltrú",
+    "description": "Botiga d'alimentació de l'Europa de l'Est al Carrer de la Llibertat, 131, Vilanova i la Geltrú. Productes de Rússia, Polònia, Ucraïna i Romania, i verdura fresca.",
+    "ogAlt": "Samovar, botiga d'alimentació a Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Alimentació · Vilanova i la Geltrú"
+  },
+  "cookies": {
+    "policy": "Galetes",
+    "accept": "Acceptar",
+    "reject": "Només essencials",
+    "text": "Fem servir galetes analítiques per saber com es consulta el lloc. Pot acceptar-les o quedar-se només amb les essencials."
+  },
+  "a11y": {
+    "langSwitch": "Canvi d'idioma",
+    "menuToggle": "Obre el menú"
+  },
+  "offer": {
+    "kicker": "L'hem feta per al teu negoci",
+    "title": "Només has de decidir si la vols.",
+    "lead": "",
+    "priceWasLabel": "Fer-la des de zero",
+    "priceWas": "800 – 1.800 € + manteniment",
+    "priceNowLabel": "Amb nosaltres",
+    "priceNow": "120 €",
+    "priceNowNote": "l'any + IVA",
+    "priceEquiv": "Són 10 € al mes, tot inclòs.",
+    "features": [
+      "Tres idiomes: català, castellà i anglès",
+      "Preparada per a Google i per als assistents d'IA",
+      "Les teves opinions reals de Google, ja incloses",
+      "Feta per al mòbil, la tauleta i l'ordinador"
+    ],
+    "until": "En línia fins al",
+    "days": "Queden {n} dies",
+    "cta": "Me la quedo",
+    "ctaPhone": "Truca i queda-te-la",
+    "ctaMail": "Escriu-nos i queda-te-la",
+    "contact": "Parla amb algú de l'equip",
+    "call": "Truca'ns",
+    "close": "Tanca",
+    "pill": "Què passa amb aquesta web?",
+    "foot": "Pagament segur. {terms}. Si no la vols, la retirem quan acabi el període sense cap cost.",
+    "termsLabel": "Condicions",
+    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+  }
+}
