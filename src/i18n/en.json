@@ -1,213 +1,212 @@
 {
- "lang": "en",
- "locale": "en_GB",
- "ogLocale": "en_GB",
- "pathPrefix": "../",
- "countryName": "Spain",
- "brand_sub": "Alimentació · Vilanova i la Geltrú",
- "nav": {
-  "s1": "The shop",
-  "s2": "What you'll find",
-  "s3": "How to buy",
-  "s4": "Behind the counter",
-  "s5": "Reviews",
-  "contact": "Contact",
-  "skip": "Skip to main content",
-  "label": "Main navigation"
- },
- "hero": {
-  "eyebrow": "Carrer de la Llibertat, 131 · Vilanova i la Geltrú",
-  "title": "Botiga d'alimentació de l'Europa de l'Est",
-  "subtitle": "Preserves, cured meats, cheeses, sweets and fresh vegetables from half of Europe, in a neighbourhood shop where someone always knows what you are missing.",
-  "ctaPrimary": "Call the shop",
-  "ctaSecondary": "Get directions",
-  "fact1": "Eastern European produce",
-  "fact2": "Preserves, sweets and drinks",
-  "fact3": "Fresh vegetables each week",
-  "viewOnGoogle": "See the Google listing",
-  "photoAlt": "Inside the food shop, with the product shelves",
-  "photoCredit": "Photo",
-  "headline": "Eastern European food shop"
- },
- "about": {
-  "eyebrow": "The shop",
-  "title": "A shop that knows the food it sells",
-  "lead": "Samovar is a food shop on Carrer de la Llibertat in Vilanova. It brings in products from Russia, Poland, Ukraine, Romania and the neighbouring countries.",
-  "body1": "It is not a supermarket: the shelves are chosen. Preserves, smoked fish, cured meats, cheeses, sweets and drinks that cannot be found anywhere else in Vilanova, next to the fresh vegetables of the week.",
-  "body2": "First-time visitors tend to leave with more than they came for, and regulars know they will find what the supermarket does not stock: cucumbers for fermenting, a particular cheese, or the sweet from their childhood.",
-  "fact1Label": "On som",
-  "fact1Value": "Carrer de la Llibertat",
-  "fact2Label": "Producte",
-  "fact2Value": "De l'est d'Europa",
-  "fact3Label": "També hi ha",
-  "fact3Value": "Fresc de la setmana",
-  "fact4Label": "Tracte",
-  "fact4Value": "De botiga de barri"
- },
- "features": {
-  "eyebrow": "What you'll find",
-  "title": "What is on the shelves",
-  "lead": "Not everything is here, but what people look for is. These are the families that leave the shop most often.",
-  "items": {
-   "p1": {
-    "title": "Preserves and salt-cured goods",
-    "text": "Tinned fish, pickled vegetables, cucumbers and dried tomatoes, in the brands people know."
-   },
-   "p2": {
-    "title": "Cured meats and cheeses",
-    "text": "Smoked sausages, fresh and aged cheeses, and what it takes for breakfast as at home."
-   },
-   "p3": {
-    "title": "Sweets",
-    "text": "Biscuits, chocolates and baked sweets from eastern countries, some hard to find outside the shop."
-   },
-   "p4": {
-    "title": "Drinks",
-    "text": "Soft drinks, waters and traditional drinks, with the brands people around here ask for."
-   },
-   "p5": {
-    "title": "Fresh vegetables",
-    "text": "The fresh produce of the week: what gets used for cooking and for fermenting at home."
-   },
-   "p6": {
-    "title": "Orders",
-    "text": "If a particular product is missing, it can be ordered and you are told when it arrives."
-   }
+  "lang": "en",
+  "locale": "en_GB",
+  "ogLocale": "en_GB",
+  "pathPrefix": "../",
+  "countryName": "Spain",
+  "brand_sub": "Alimentació · Vilanova i la Geltrú",
+  "nav": {
+    "s1": "The shop",
+    "s2": "What you'll find",
+    "s3": "How to buy",
+    "s4": "Behind the counter",
+    "s5": "Reviews",
+    "contact": "Contact",
+    "skip": "Skip to main content",
+    "label": "Main navigation"
+  },
+  "hero": {
+    "eyebrow": "Carrer de la Llibertat, 131 · Vilanova i la Geltrú",
+    "title": "Botiga d'alimentació de l'Europa de l'Est",
+    "subtitle": "Preserves, cured meats, cheeses, sweets and fresh vegetables from half of Europe, in a neighbourhood shop where someone always knows what you are missing.",
+    "ctaPrimary": "Call the shop",
+    "ctaSecondary": "Get directions",
+    "fact1": "Eastern European produce",
+    "fact2": "Preserves, sweets and drinks",
+    "fact3": "Fresh vegetables each week",
+    "viewOnGoogle": "See the Google listing",
+    "photoAlt": "Inside the food shop, with the product shelves",
+    "photoCredit": "Photo",
+    "headline": "Eastern European food shop"
+  },
+  "about": {
+    "eyebrow": "The shop",
+    "title": "A shop that knows the food it sells",
+    "lead": "Samovar is a food shop on Carrer de la Llibertat in Vilanova. It brings in products from Russia, Poland, Ukraine, Romania and the neighbouring countries.",
+    "body1": "It is not a supermarket: the shelves are chosen. Preserves, smoked fish, cured meats, cheeses, sweets and drinks that cannot be found anywhere else in Vilanova, next to the fresh vegetables of the week.",
+    "body2": "First-time visitors tend to leave with more than they came for, and regulars know they will find what the supermarket does not stock: cucumbers for fermenting, a particular cheese, or the sweet from their childhood.",
+    "fact1Label": "On som",
+    "fact1Value": "Carrer de la Llibertat",
+    "fact2Label": "Producte",
+    "fact2Value": "De l'est d'Europa",
+    "fact3Label": "També hi ha",
+    "fact3Value": "Fresc de la setmana",
+    "fact4Label": "Tracte",
+    "fact4Value": "De botiga de barri"
+  },
+  "features": {
+    "eyebrow": "What you'll find",
+    "title": "What is on the shelves",
+    "lead": "Not everything is here, but what people look for is. These are the families that leave the shop most often.",
+    "items": {
+      "p1": {
+        "title": "Preserves and salt-cured goods",
+        "text": "Tinned fish, pickled vegetables, cucumbers and dried tomatoes, in the brands people know."
+      },
+      "p2": {
+        "title": "Cured meats and cheeses",
+        "text": "Smoked sausages, fresh and aged cheeses, and what it takes for breakfast as at home."
+      },
+      "p3": {
+        "title": "Sweets",
+        "text": "Biscuits, chocolates and baked sweets from eastern countries, some hard to find outside the shop."
+      },
+      "p4": {
+        "title": "Drinks",
+        "text": "Soft drinks, waters and traditional drinks, with the brands people around here ask for."
+      },
+      "p5": {
+        "title": "Fresh vegetables",
+        "text": "The fresh produce of the week: what gets used for cooking and for fermenting at home."
+      },
+      "p6": {
+        "title": "Orders",
+        "text": "If a particular product is missing, it can be ordered and you are told when it arrives."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "How to buy",
+    "title": "Walk in, look, ask",
+    "lead": "The shop works like any neighbourhood shop: nothing is needed to come in.",
+    "note": "If you do not know a product, ask: it is the quickest way to find out whether it is what you want.",
+    "items": {
+      "s1": {
+        "title": "You come in",
+        "text": "On Carrer de la Llibertat, with the rest of the neighbourhood shops."
+      },
+      "s2": {
+        "title": "You look at the shelves",
+        "text": "There is preserved and fresh produce, and not all of it is on display: ask about what you cannot find."
+      },
+      "s3": {
+        "title": "You ask",
+        "text": "Whoever is serving knows the products and can tell you how to cook them or what they are like."
+      },
+      "s4": {
+        "title": "You take it away",
+        "text": "You pay at the counter, and anything ordered is noted so you can be told when it arrives."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Behind the counter",
+    "title": "A shop for anyone missing home",
+    "text": "Part of the shop is preserved and dry goods that keep for months; the other part is fresh and changes every week. Both sit in the same aisle, and that is what makes it worth walking in.",
+    "note": "If you are looking for something specific and cannot see it, ask: many things can be ordered.",
+    "chip1": "Preserves",
+    "chip2": "Cheeses",
+    "chip3": "Sweets",
+    "chip4": "Fresh vegetables"
+  },
+  "reviews": {
+    "eyebrow": "Reviews",
+    "title": "What customers say",
+    "lead": "Reviews published on the shop's Google listing, reproduced as they were written.",
+    "starsLabel": "{n} out of 5 stars",
+    "reviewsWord": "reviews",
+    "onGoogle": "on Google",
+    "readAll": "Read all reviews",
+    "items": {
+      "r1": {
+        "text": "It is really nice to have this shop in the neighbourhood. A lot of products from different regions. They even have fresh cucumbers for pickling.",
+        "author": "Grzegorz Smajdor",
+        "meta": "a year ago",
+        "stars": 5
+      },
+      "r2": {
+        "text": "A lovely place with central and eastern European food in beautiful Vilanova i la Geltrú.",
+        "author": "Ted Gawlik",
+        "meta": "5 years ago",
+        "stars": 5
+      },
+      "r3": {
+        "text": "I find here what I cannot find anywhere else. They have always been helpful and pointed me in the right direction.",
+        "author": "Google customer",
+        "meta": "2 years ago",
+        "stars": 5
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Drop by or call",
+    "lead": "To check whether a particular product is in, the phone works. To choose, it is worth coming in and looking at the shelves.",
+    "addressLabel": "Address",
+    "phoneNote": "Direct line to the shop.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Google listing",
+    "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
+    "mapLoad": "Load the map",
+    "mapTitle": "Map showing the shop location",
+    "ctaCall": "Call the shop",
+    "ctaDirections": "Directions",
+    "whatsappCta": "Message on WhatsApp"
+  },
+  "footer": {
+    "tagline": "Eastern European food shop on Carrer de la Llibertat, Vilanova.",
+    "navTitle": "Sections",
+    "contactTitle": "Contact",
+    "legalTitle": "Information",
+    "siteLink": "Google listing",
+    "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
+  },
+  "meta": {
+    "title": "Samovar · Botiga d'alimentació de l'Europa de l'Est · Vilanova i la Geltrú",
+    "description": "Botiga d'alimentació de l'Europa de l'Est al Carrer de la Llibertat, 131, Vilanova i la Geltrú. Productes de Rússia, Polònia, Ucraïna i Romania, i verdura fresca.",
+    "ogAlt": "Samovar, botiga d'alimentació a Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Food shop · Vilanova i la Geltrú"
+  },
+  "cookies": {
+    "policy": "Cookies",
+    "accept": "Accept",
+    "reject": "Essentials only",
+    "text": "We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones."
+  },
+  "a11y": {
+    "langSwitch": "Language switch",
+    "menuToggle": "Open the menu"
+  },
+  "offer": {
+    "kicker": "Made to measure for your business",
+    "title": "You only have to decide whether you want it.",
+    "lead": "",
+    "priceWasLabel": "Building it from scratch",
+    "priceWas": "€800 – 1,800 + maintenance",
+    "priceNowLabel": "With us",
+    "priceNow": "€120",
+    "priceNowNote": "a year + VAT",
+    "priceEquiv": "",
+    "features": [
+      "Subdomain and hosting included",
+      "In Catalan, Spanish and English",
+      "Designed for mobile, tablet and desktop",
+      "With a selection of your customers' best Google reviews"
+    ],
+    "until": "Online until",
+    "days": "{n} days left",
+    "cta": "I'll take it",
+    "ctaPhone": "Call and keep it",
+    "ctaMail": "Write and keep it",
+    "contact": "Talk to someone on the team",
+    "call": "Call us",
+    "close": "Close",
+    "pill": "What is this website?",
+    "foot": "{terms}",
+    "termsLabel": "Terms",
+    "termsHref": "https://websites.datarellie.com/conditions.html",
+    "barLead": "Your website for"
   }
- },
- "menu": {
-  "eyebrow": "How to buy",
-  "title": "Walk in, look, ask",
-  "lead": "The shop works like any neighbourhood shop: nothing is needed to come in.",
-  "note": "If you do not know a product, ask: it is the quickest way to find out whether it is what you want.",
-  "items": {
-   "s1": {
-    "title": "You come in",
-    "text": "On Carrer de la Llibertat, with the rest of the neighbourhood shops."
-   },
-   "s2": {
-    "title": "You look at the shelves",
-    "text": "There is preserved and fresh produce, and not all of it is on display: ask about what you cannot find."
-   },
-   "s3": {
-    "title": "You ask",
-    "text": "Whoever is serving knows the products and can tell you how to cook them or what they are like."
-   },
-   "s4": {
-    "title": "You take it away",
-    "text": "You pay at the counter, and anything ordered is noted so you can be told when it arrives."
-   }
-  }
- },
- "aside": {
-  "eyebrow": "Behind the counter",
-  "title": "A shop for anyone missing home",
-  "text": "Part of the shop is preserved and dry goods that keep for months; the other part is fresh and changes every week. Both sit in the same aisle, and that is what makes it worth walking in.",
-  "note": "If you are looking for something specific and cannot see it, ask: many things can be ordered.",
-  "chip1": "Preserves",
-  "chip2": "Cheeses",
-  "chip3": "Sweets",
-  "chip4": "Fresh vegetables"
- },
- "reviews": {
-  "eyebrow": "Reviews",
-  "title": "What customers say",
-  "lead": "Reviews published on the shop's Google listing, reproduced as they were written.",
-  "starsLabel": "{n} out of 5 stars",
-  "reviewsWord": "reviews",
-  "onGoogle": "on Google",
-  "readAll": "Read all reviews",
-  "items": {
-   "r1": {
-    "text": "It is really nice to have this shop in the neighbourhood. A lot of products from different regions. They even have fresh cucumbers for pickling.",
-    "author": "Grzegorz Smajdor",
-    "meta": "a year ago",
-    "stars": 5
-   },
-   "r2": {
-    "text": "A lovely place with central and eastern European food in beautiful Vilanova i la Geltrú.",
-    "author": "Ted Gawlik",
-    "meta": "5 years ago",
-    "stars": 5
-   },
-   "r3": {
-    "text": "I find here what I cannot find anywhere else. They have always been helpful and pointed me in the right direction.",
-    "author": "Google customer",
-    "meta": "2 years ago",
-    "stars": 5
-   }
-  }
- },
- "contact": {
-  "eyebrow": "Contact",
-  "title": "Drop by or call",
-  "lead": "To check whether a particular product is in, the phone works. To choose, it is worth coming in and looking at the shelves.",
-  "addressLabel": "Address",
-  "phoneNote": "Direct line to the shop.",
-  "plusCodeLabel": "Plus code",
-  "listingLabel": "Google listing",
-  "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
-  "mapLoad": "Load the map",
-  "mapTitle": "Map showing the shop location",
-  "ctaCall": "Call the shop",
-  "ctaDirections": "Directions",
-  "whatsappCta": "Message on WhatsApp"
- },
- "footer": {
-  "tagline": "Eastern European food shop on Carrer de la Llibertat, Vilanova.",
-  "navTitle": "Sections",
-  "contactTitle": "Contact",
-  "legalTitle": "Information",
-  "siteLink": "Google listing",
-  "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
- },
- "meta": {
-  "title": "Samovar · Botiga d'alimentació de l'Europa de l'Est · Vilanova i la Geltrú",
-  "description": "Botiga d'alimentació de l'Europa de l'Est al Carrer de la Llibertat, 131, Vilanova i la Geltrú. Productes de Rússia, Polònia, Ucraïna i Romania, i verdura fresca.",
-  "ogAlt": "Samovar, botiga d'alimentació a Vilanova i la Geltrú"
- },
- "brand": {
-  "sub": "Food shop · Vilanova i la Geltrú"
- },
- "cookies": {
-  "policy": "Cookies",
-  "accept": "Accept",
-  "reject": "Essentials only",
-  "text": "We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones."
- },
- "a11y": {
-  "langSwitch": "Language switch",
-  "menuToggle": "Open the menu"
- },
- "offer": {
-  "kicker": "Made to measure for your business",
-  "title": "You only have to decide whether you want it.",
-  "lead": "",
-  "priceWasLabel": "Building it from scratch",
-  "priceWas": "€800 – 1,800 + maintenance",
-  "priceNowLabel": "With us",
-  "priceNow": "€120",
-  "priceNowNote": "a year + VAT",
-  "priceEquiv": "That is €10 a month, all included.",
-  "features": [
-   "Your address, phone and opening hours, exactly as they are",
-   "Your real Google reviews, nothing invented",
-   "In Catalan, Spanish and English",
-   "Subdomain and hosting included",
-   "Designed for mobile, tablet and desktop"
-  ],
-  "until": "Online until",
-  "days": "{n} days left",
-  "cta": "I'll take it",
-  "ctaPhone": "Call and keep it",
-  "ctaMail": "Write and keep it",
-  "contact": "Talk to someone on the team",
-  "call": "Call us",
-  "close": "Close",
-  "pill": "What is this website?",
-  "foot": "{terms}",
-  "termsLabel": "Terms",
-  "termsHref": "https://websites.datarellie.com/conditions.html",
-  "barLead": "Your website for"
- }
 }

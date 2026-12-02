@@ -1,213 +1,212 @@
 {
- "lang": "es",
- "locale": "es_ES",
- "ogLocale": "es_ES",
- "pathPrefix": "../",
- "countryName": "España",
- "brand_sub": "Alimentació · Vilanova i la Geltrú",
- "nav": {
-  "s1": "La tienda",
-  "s2": "Qué encontrarás",
-  "s3": "Cómo comprar",
-  "s4": "Detrás del mostrador",
-  "s5": "Opiniones",
-  "contact": "Contacto",
-  "skip": "Ve al contenido principal",
-  "label": "Navegación principal"
- },
- "hero": {
-  "eyebrow": "Carrer de la Llibertat, 131 · Vilanova i la Geltrú",
-  "title": "Botiga d'alimentació de l'Europa de l'Est",
-  "subtitle": "Conservas, embutidos, quesos, dulces y verdura fresca de media Europa, en una tienda de barrio donde siempre hay alguien que sabe qué te falta.",
-  "ctaPrimary": "Llamar a la tienda",
-  "ctaSecondary": "Cómo llegar",
-  "fact1": "Producto de la Europa del Este",
-  "fact2": "Conservas, dulces y bebidas",
-  "fact3": "Verdura fresca de la semana",
-  "viewOnGoogle": "Ver la ficha en Google",
-  "photoAlt": "Interior de la tienda de alimentación, con las estanterías de productos",
-  "photoCredit": "Foto",
-  "headline": "Tienda de alimentación de la Europa del Este"
- },
- "about": {
-  "eyebrow": "La tienda",
-  "title": "Una tienda que conoce el producto que vende",
-  "lead": "Samovar es una tienda de alimentación en la calle de la Llibertat, en Vilanova. Trae producto de Rusia, Polonia, Ucrania, Rumanía y los países vecinos.",
-  "body1": "No es un supermercado: es una tienda donde las estanterías están elegidas. Conservas, pescado ahumado, embutidos, quesos, dulces y bebidas que en Vilanova no se encuentran en ningún otro sitio, junto a la verdura fresca de cada semana.",
-  "body2": "Quien entra por primera vez suele salir con más de lo que buscaba, y quien va a menudo ya sabe que encontrará lo que no encuentra en el supermercado: pepinos para fermentar, un queso concreto o el dulce de su infancia.",
-  "fact1Label": "On som",
-  "fact1Value": "Carrer de la Llibertat",
-  "fact2Label": "Producte",
-  "fact2Value": "De l'est d'Europa",
-  "fact3Label": "També hi ha",
-  "fact3Value": "Fresc de la setmana",
-  "fact4Label": "Tracte",
-  "fact4Value": "De botiga de barri"
- },
- "features": {
-  "eyebrow": "Qué encontrarás",
-  "title": "Lo que hay en las estanterías",
-  "lead": "No está todo, pero está lo que la gente busca. Estas son las familias que más salen de la tienda.",
-  "items": {
-   "p1": {
-    "title": "Conservas y salazones",
-    "text": "Conservas de pescado, verduras en vinagre, pepinos y tomates secos, en las marcas de siempre."
-   },
-   "p2": {
-    "title": "Embutidos y quesos",
-    "text": "Embutidos ahumados, quesos frescos y curados, y lo necesario para un desayuno como en casa."
-   },
-   "p3": {
-    "title": "Dulces",
-    "text": "Galletas, chocolates y dulces de horno de países del este, algunos difíciles de encontrar fuera de la tienda."
-   },
-   "p4": {
-    "title": "Bebidas",
-    "text": "Refrescos, aguas y bebidas tradicionales, con las marcas que pide la gente de la comarca."
-   },
-   "p5": {
-    "title": "Verdura fresca",
-    "text": "Lo fresco de la semana: lo que se usa para cocinar y para fermentar en casa."
-   },
-   "p6": {
-    "title": "Encargos",
-    "text": "Si hay un producto concreto que no está, se puede pedir y avisar cuando llegue."
-   }
+  "lang": "es",
+  "locale": "es_ES",
+  "ogLocale": "es_ES",
+  "pathPrefix": "../",
+  "countryName": "España",
+  "brand_sub": "Alimentació · Vilanova i la Geltrú",
+  "nav": {
+    "s1": "La tienda",
+    "s2": "Qué encontrarás",
+    "s3": "Cómo comprar",
+    "s4": "Detrás del mostrador",
+    "s5": "Opiniones",
+    "contact": "Contacto",
+    "skip": "Ve al contenido principal",
+    "label": "Navegación principal"
+  },
+  "hero": {
+    "eyebrow": "Carrer de la Llibertat, 131 · Vilanova i la Geltrú",
+    "title": "Botiga d'alimentació de l'Europa de l'Est",
+    "subtitle": "Conservas, embutidos, quesos, dulces y verdura fresca de media Europa, en una tienda de barrio donde siempre hay alguien que sabe qué te falta.",
+    "ctaPrimary": "Llamar a la tienda",
+    "ctaSecondary": "Cómo llegar",
+    "fact1": "Producto de la Europa del Este",
+    "fact2": "Conservas, dulces y bebidas",
+    "fact3": "Verdura fresca de la semana",
+    "viewOnGoogle": "Ver la ficha en Google",
+    "photoAlt": "Interior de la tienda de alimentación, con las estanterías de productos",
+    "photoCredit": "Foto",
+    "headline": "Tienda de alimentación de la Europa del Este"
+  },
+  "about": {
+    "eyebrow": "La tienda",
+    "title": "Una tienda que conoce el producto que vende",
+    "lead": "Samovar es una tienda de alimentación en la calle de la Llibertat, en Vilanova. Trae producto de Rusia, Polonia, Ucrania, Rumanía y los países vecinos.",
+    "body1": "No es un supermercado: es una tienda donde las estanterías están elegidas. Conservas, pescado ahumado, embutidos, quesos, dulces y bebidas que en Vilanova no se encuentran en ningún otro sitio, junto a la verdura fresca de cada semana.",
+    "body2": "Quien entra por primera vez suele salir con más de lo que buscaba, y quien va a menudo ya sabe que encontrará lo que no encuentra en el supermercado: pepinos para fermentar, un queso concreto o el dulce de su infancia.",
+    "fact1Label": "On som",
+    "fact1Value": "Carrer de la Llibertat",
+    "fact2Label": "Producte",
+    "fact2Value": "De l'est d'Europa",
+    "fact3Label": "També hi ha",
+    "fact3Value": "Fresc de la setmana",
+    "fact4Label": "Tracte",
+    "fact4Value": "De botiga de barri"
+  },
+  "features": {
+    "eyebrow": "Qué encontrarás",
+    "title": "Lo que hay en las estanterías",
+    "lead": "No está todo, pero está lo que la gente busca. Estas son las familias que más salen de la tienda.",
+    "items": {
+      "p1": {
+        "title": "Conservas y salazones",
+        "text": "Conservas de pescado, verduras en vinagre, pepinos y tomates secos, en las marcas de siempre."
+      },
+      "p2": {
+        "title": "Embutidos y quesos",
+        "text": "Embutidos ahumados, quesos frescos y curados, y lo necesario para un desayuno como en casa."
+      },
+      "p3": {
+        "title": "Dulces",
+        "text": "Galletas, chocolates y dulces de horno de países del este, algunos difíciles de encontrar fuera de la tienda."
+      },
+      "p4": {
+        "title": "Bebidas",
+        "text": "Refrescos, aguas y bebidas tradicionales, con las marcas que pide la gente de la comarca."
+      },
+      "p5": {
+        "title": "Verdura fresca",
+        "text": "Lo fresco de la semana: lo que se usa para cocinar y para fermentar en casa."
+      },
+      "p6": {
+        "title": "Encargos",
+        "text": "Si hay un producto concreto que no está, se puede pedir y avisar cuando llegue."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "Cómo comprar",
+    "title": "Entrar, mirar y preguntar",
+    "lead": "La tienda funciona como cualquier tienda de barrio: no hace falta nada para entrar.",
+    "note": "Si no conoces un producto, pregúntalo: es la forma más rápida de saber si es lo que buscas.",
+    "items": {
+      "s1": {
+        "title": "Vienes a la tienda",
+        "text": "En la calle de la Llibertat, con el resto de tiendas del barrio."
+      },
+      "s2": {
+        "title": "Miras las estanterías",
+        "text": "Hay producto en conserva y fresco, y no todo está a la vista: pregunta por lo que no encuentres."
+      },
+      "s3": {
+        "title": "Preguntas",
+        "text": "Quien atiende conoce el producto y puede decirte cómo se cocina o a qué se parece."
+      },
+      "s4": {
+        "title": "Te lo llevas",
+        "text": "Se paga en el mostrador y, si hace falta, se apunta lo que has pedido para avisarte."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Detrás del mostrador",
+    "title": "Una tienda para quien echa de menos lo de casa",
+    "text": "Una parte de la tienda es producto en conserva y en seco, que aguanta meses; la otra es fresco, que cambia cada semana. Las dos cosas conviven en el mismo pasillo, y eso es lo que hace que valga la pena entrar.",
+    "note": "Si buscas un producto concreto y no lo ves, pregúntalo: muchas cosas se pueden encargar.",
+    "chip1": "Conservas",
+    "chip2": "Quesos",
+    "chip3": "Dulces",
+    "chip4": "Verdura fresca"
+  },
+  "reviews": {
+    "eyebrow": "Opiniones",
+    "title": "Lo que dicen los clientes",
+    "lead": "Opiniones publicadas en la ficha de Google de la tienda, reproducidas tal como las escribieron.",
+    "starsLabel": "{n} de 5 estrellas",
+    "reviewsWord": "opiniones",
+    "onGoogle": "en Google",
+    "readAll": "Leer todas las opiniones",
+    "items": {
+      "r1": {
+        "text": "Es muy agradable tener esta tienda en el barrio. Muchos productos de regiones diferentes. Incluso tienen pepinos frescos para fermentar.",
+        "author": "Grzegorz Smajdor",
+        "meta": "Hace un año",
+        "stars": 5
+      },
+      "r2": {
+        "text": "Un sitio encantador con comida de Europa central y del este en la bonita Vilanova i la Geltrú.",
+        "author": "Ted Gawlik",
+        "meta": "Hace 5 años",
+        "stars": 5
+      },
+      "r3": {
+        "text": "Encuentro lo que no encuentro en ningún otro sitio. Siempre me han atendido bien y me han ayudado a elegir.",
+        "author": "Cliente de Google",
+        "meta": "Hace 2 años",
+        "stars": 5
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contacto",
+    "title": "Pasa por la tienda o llama",
+    "lead": "Para saber si hay un producto concreto, el teléfono va bien. Para elegir, merece la pena venir y mirar las estanterías.",
+    "addressLabel": "Dirección",
+    "phoneNote": "Llamada directa a la tienda.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Ficha en Google",
+    "mapNote": "El mapa se carga cuando aceptas las cookies. También puedes abrir la ubicación directamente en Google Maps.",
+    "mapLoad": "Cargar el mapa",
+    "mapTitle": "Mapa con la ubicación de la tienda",
+    "ctaCall": "Llamar a la tienda",
+    "ctaDirections": "Indicaciones",
+    "whatsappCta": "Escribir por WhatsApp"
+  },
+  "footer": {
+    "tagline": "Tienda de alimentación de la Europa del Este en la calle de la Llibertat, Vilanova.",
+    "navTitle": "Secciones",
+    "contactTitle": "Contacto",
+    "legalTitle": "Información",
+    "siteLink": "Ficha en Google",
+    "legal": "Este sitio solo usa cookies analíticas, y solo si las aceptas. No hay publicidad ni perfiles de visitantes."
+  },
+  "meta": {
+    "title": "Samovar · Botiga d'alimentació de l'Europa de l'Est · Vilanova i la Geltrú",
+    "description": "Botiga d'alimentació de l'Europa de l'Est al Carrer de la Llibertat, 131, Vilanova i la Geltrú. Productes de Rússia, Polònia, Ucraïna i Romania, i verdura fresca.",
+    "ogAlt": "Samovar, botiga d'alimentació a Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Alimentación · Vilanova i la Geltrú"
+  },
+  "cookies": {
+    "policy": "Cookies",
+    "accept": "Aceptar",
+    "reject": "Solo esenciales",
+    "text": "Usamos cookies analíticas para saber cómo se consulta el sitio. Puedes aceptarlas o quedarte solo con las esenciales."
+  },
+  "a11y": {
+    "langSwitch": "Cambio de idioma",
+    "menuToggle": "Abre el menú"
+  },
+  "offer": {
+    "kicker": "La hemos hecho a medida para tu negocio",
+    "title": "Solo tienes que decidir si la quieres.",
+    "lead": "",
+    "priceWasLabel": "Hacerla desde cero",
+    "priceWas": "800 – 1.800 € + mantenimiento",
+    "priceNowLabel": "Con nosotros",
+    "priceNow": "120 €",
+    "priceNowNote": "al año + IVA",
+    "priceEquiv": "",
+    "features": [
+      "Subdominio y hosting incluido",
+      "En catalán, castellano e inglés",
+      "Diseñado para móvil, tableta y ordenador",
+      "Con una selección de las mejores reseñas de tus clientes en Google"
+    ],
+    "until": "En línea hasta el",
+    "days": "Quedan {n} días",
+    "cta": "Me la quedo",
+    "ctaPhone": "Llama y quédate con ella",
+    "ctaMail": "Escríbenos y quédate con ella",
+    "contact": "Habla con alguien del equipo",
+    "call": "Llámanos",
+    "close": "Cerrar",
+    "pill": "¿Qué pasa con esta web?",
+    "foot": "{terms}",
+    "termsLabel": "Condiciones",
+    "termsHref": "https://websites.datarellie.com/conditions.html",
+    "barLead": "Tu web por"
   }
- },
- "menu": {
-  "eyebrow": "Cómo comprar",
-  "title": "Entrar, mirar y preguntar",
-  "lead": "La tienda funciona como cualquier tienda de barrio: no hace falta nada para entrar.",
-  "note": "Si no conoces un producto, pregúntalo: es la forma más rápida de saber si es lo que buscas.",
-  "items": {
-   "s1": {
-    "title": "Vienes a la tienda",
-    "text": "En la calle de la Llibertat, con el resto de tiendas del barrio."
-   },
-   "s2": {
-    "title": "Miras las estanterías",
-    "text": "Hay producto en conserva y fresco, y no todo está a la vista: pregunta por lo que no encuentres."
-   },
-   "s3": {
-    "title": "Preguntas",
-    "text": "Quien atiende conoce el producto y puede decirte cómo se cocina o a qué se parece."
-   },
-   "s4": {
-    "title": "Te lo llevas",
-    "text": "Se paga en el mostrador y, si hace falta, se apunta lo que has pedido para avisarte."
-   }
-  }
- },
- "aside": {
-  "eyebrow": "Detrás del mostrador",
-  "title": "Una tienda para quien echa de menos lo de casa",
-  "text": "Una parte de la tienda es producto en conserva y en seco, que aguanta meses; la otra es fresco, que cambia cada semana. Las dos cosas conviven en el mismo pasillo, y eso es lo que hace que valga la pena entrar.",
-  "note": "Si buscas un producto concreto y no lo ves, pregúntalo: muchas cosas se pueden encargar.",
-  "chip1": "Conservas",
-  "chip2": "Quesos",
-  "chip3": "Dulces",
-  "chip4": "Verdura fresca"
- },
- "reviews": {
-  "eyebrow": "Opiniones",
-  "title": "Lo que dicen los clientes",
-  "lead": "Opiniones publicadas en la ficha de Google de la tienda, reproducidas tal como las escribieron.",
-  "starsLabel": "{n} de 5 estrellas",
-  "reviewsWord": "opiniones",
-  "onGoogle": "en Google",
-  "readAll": "Leer todas las opiniones",
-  "items": {
-   "r1": {
-    "text": "Es muy agradable tener esta tienda en el barrio. Muchos productos de regiones diferentes. Incluso tienen pepinos frescos para fermentar.",
-    "author": "Grzegorz Smajdor",
-    "meta": "Hace un año",
-    "stars": 5
-   },
-   "r2": {
-    "text": "Un sitio encantador con comida de Europa central y del este en la bonita Vilanova i la Geltrú.",
-    "author": "Ted Gawlik",
-    "meta": "Hace 5 años",
-    "stars": 5
-   },
-   "r3": {
-    "text": "Encuentro lo que no encuentro en ningún otro sitio. Siempre me han atendido bien y me han ayudado a elegir.",
-    "author": "Cliente de Google",
-    "meta": "Hace 2 años",
-    "stars": 5
-   }
-  }
- },
- "contact": {
-  "eyebrow": "Contacto",
-  "title": "Pasa por la tienda o llama",
-  "lead": "Para saber si hay un producto concreto, el teléfono va bien. Para elegir, merece la pena venir y mirar las estanterías.",
-  "addressLabel": "Dirección",
-  "phoneNote": "Llamada directa a la tienda.",
-  "plusCodeLabel": "Plus code",
-  "listingLabel": "Ficha en Google",
-  "mapNote": "El mapa se carga cuando aceptas las cookies. También puedes abrir la ubicación directamente en Google Maps.",
-  "mapLoad": "Cargar el mapa",
-  "mapTitle": "Mapa con la ubicación de la tienda",
-  "ctaCall": "Llamar a la tienda",
-  "ctaDirections": "Indicaciones",
-  "whatsappCta": "Escribir por WhatsApp"
- },
- "footer": {
-  "tagline": "Tienda de alimentación de la Europa del Este en la calle de la Llibertat, Vilanova.",
-  "navTitle": "Secciones",
-  "contactTitle": "Contacto",
-  "legalTitle": "Información",
-  "siteLink": "Ficha en Google",
-  "legal": "Este sitio solo usa cookies analíticas, y solo si las aceptas. No hay publicidad ni perfiles de visitantes."
- },
- "meta": {
-  "title": "Samovar · Botiga d'alimentació de l'Europa de l'Est · Vilanova i la Geltrú",
-  "description": "Botiga d'alimentació de l'Europa de l'Est al Carrer de la Llibertat, 131, Vilanova i la Geltrú. Productes de Rússia, Polònia, Ucraïna i Romania, i verdura fresca.",
-  "ogAlt": "Samovar, botiga d'alimentació a Vilanova i la Geltrú"
- },
- "brand": {
-  "sub": "Alimentación · Vilanova i la Geltrú"
- },
- "cookies": {
-  "policy": "Cookies",
-  "accept": "Aceptar",
-  "reject": "Solo esenciales",
-  "text": "Usamos cookies analíticas para saber cómo se consulta el sitio. Puedes aceptarlas o quedarte solo con las esenciales."
- },
- "a11y": {
-  "langSwitch": "Cambio de idioma",
-  "menuToggle": "Abre el menú"
- },
- "offer": {
-  "kicker": "La hemos hecho a medida para tu negocio",
-  "title": "Solo tienes que decidir si la quieres.",
-  "lead": "",
-  "priceWasLabel": "Hacerla desde cero",
-  "priceWas": "800 – 1.800 € + mantenimiento",
-  "priceNowLabel": "Con nosotros",
-  "priceNow": "120 €",
-  "priceNowNote": "al año + IVA",
-  "priceEquiv": "Son 10 € al mes, todo incluido.",
-  "features": [
-   "Tu dirección, tu teléfono y tu horario, tal como son",
-   "Tus opiniones de Google, sin inventar ninguna",
-   "En catalán, castellano e inglés",
-   "Subdominio y hosting incluido",
-   "Diseñado para móvil, tableta y ordenador"
-  ],
-  "until": "En línea hasta el",
-  "days": "Quedan {n} días",
-  "cta": "Me la quedo",
-  "ctaPhone": "Llama y quédate con ella",
-  "ctaMail": "Escríbenos y quédate con ella",
-  "contact": "Habla con alguien del equipo",
-  "call": "Llámanos",
-  "close": "Cerrar",
-  "pill": "¿Qué pasa con esta web?",
-  "foot": "{terms}",
-  "termsLabel": "Condiciones",
-  "termsHref": "https://websites.datarellie.com/conditions.html",
-  "barLead": "Tu web por"
- }
 }
