@@ -4,7 +4,7 @@
   "ogLocale": "es_ES",
   "pathPrefix": "../",
   "countryName": "España",
-  "brand_sub": "Alimentació · Vilanova i la Geltrú",
+  "brand_sub": "Alimentación · Vilanova i la Geltrú",
   "nav": {
     "s1": "La tienda",
     "s2": "Qué encontrarás",
@@ -17,7 +17,7 @@
   },
   "hero": {
     "eyebrow": "Carrer de la Llibertat, 131 · Vilanova i la Geltrú",
-    "title": "Botiga d'alimentació de l'Europa de l'Est",
+    "title": "Tienda de alimentación de la Europa del Este",
     "subtitle": "Conservas, embutidos, quesos, dulces y verdura fresca de media Europa, en una tienda de barrio donde siempre hay alguien que sabe qué te falta.",
     "ctaPrimary": "Llamar a la tienda",
     "ctaSecondary": "Cómo llegar",
@@ -35,14 +35,14 @@
     "lead": "Samovar es una tienda de alimentación en la calle de la Llibertat, en Vilanova. Trae producto de Rusia, Polonia, Ucrania, Rumanía y los países vecinos.",
     "body1": "No es un supermercado: es una tienda donde las estanterías están elegidas. Conservas, pescado ahumado, embutidos, quesos, dulces y bebidas que en Vilanova no se encuentran en ningún otro sitio, junto a la verdura fresca de cada semana.",
     "body2": "Quien entra por primera vez suele salir con más de lo que buscaba, y quien va a menudo ya sabe que encontrará lo que no encuentra en el supermercado: pepinos para fermentar, un queso concreto o el dulce de su infancia.",
-    "fact1Label": "On som",
+    "fact1Label": "Dónde estamos",
     "fact1Value": "Carrer de la Llibertat",
-    "fact2Label": "Producte",
-    "fact2Value": "De l'est d'Europa",
-    "fact3Label": "També hi ha",
-    "fact3Value": "Fresc de la setmana",
-    "fact4Label": "Tracte",
-    "fact4Value": "De botiga de barri",
+    "fact2Label": "Producto",
+    "fact2Value": "Del este de Europa",
+    "fact3Label": "También hay",
+    "fact3Value": "Fresco de la semana",
+    "fact4Label": "Trato",
+    "fact4Value": "De tienda de barrio",
     "illustrationAlt": "Ilustración de una barra con café, pasteles y un cartel de la carta"
   },
   "features": {
@@ -163,9 +163,9 @@
     "legal": "Este sitio solo usa cookies analíticas, y solo si las aceptas. No hay publicidad ni perfiles de visitantes."
   },
   "meta": {
-    "title": "Samovar · Botiga d'alimentació de l'Europa de l'Est · Vilanova i la Geltrú",
-    "description": "Botiga d'alimentació de l'Europa de l'Est al Carrer de la Llibertat, 131, Vilanova i la Geltrú. Productes de Rússia, Polònia, Ucraïna i Romania, i verdura fresca.",
-    "ogAlt": "Samovar, botiga d'alimentació a Vilanova i la Geltrú"
+    "title": "Samovar · Tienda de alimentación de la Europa del Este · Vilanova i la Geltrú",
+    "description": "Tienda de alimentación de la Europa del Este en la Calle de la Llibertat, 131, Vilanova i la Geltrú. Productos de Rusia, Polonia, Ucrania y Rumanía, y verdura fresca.",
+    "ogAlt": "Samovar, tienda de alimentación en Vilanova i la Geltrú"
   },
   "brand": {
     "sub": "Alimentación · Vilanova i la Geltrú"
@@ -189,7 +189,7 @@
     "priceNowLabel": "Con nosotros",
     "priceNow": "120 €",
     "priceNowNote": "al año + IVA",
-    "priceEquiv": "Son 10 € al mes, todo incluido.",
+    "priceEquiv": "",
     "features": [
       "Tres idiomas: catalán, castellano e inglés",
       "Preparada para Google y para los asistentes de IA",
@@ -207,6 +207,6 @@
     "pill": "¿Qué pasa con esta web?",
     "foot": "Pago seguro. {terms}. Si no la quieres, la retiramos al acabar el periodo sin coste.",
     "termsLabel": "Condiciones",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }
